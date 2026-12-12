@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nixan Thapa| Student Profile</title>
+</head>
+<body>
+
+    <header id="top">
+        <h1>Nixan Thapa</h1>
+        <p>Computer Engineering student from Kathmandu, Nepal</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#education">Education</a> |
+        <a href="#interests">Interests</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="images/photo.jpg" alt="Photo of Nixan Thapa" width="200">
+            <p>
+                I am a third-year Computer Engineering student. I write programs
+                mostly in C and Python, and I am learning web development this
+                semester. I speak Nepali and English.
+            </p>
+            <p>
+                I am also learning German on
+                <a href="https://www.duolingo.com/" target="_blank" rel="noopener">Duolingo</a>.
+            </p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bachelor in Computer Engineering</td>
+                        <td>ACEM</td>
+                        <td>2081 BS - 2083 BS</td>
+                    </tr>
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>KMC</td>
+                        <td>2081 BS</td>
+                    </tr>
+                    <tr>
+                        <td>SEE</td>
+                        <td>Usha Bal Vatika Secondary School</td>
+                        <td>2079 BS</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="interests">
+            <h2>Interests and Goals</h2>
+
+            <h3>My hobbies</h3>
+            <ul>
+                <li>Playing Guitar</li>
+                <li>Learning Painting</li>
+                <li>Writing small programs</li>
+                <li>Tinkering with Arduino</li>
+            </ul>
+
+            <h3>My goals this semester</h3>
+            <ol>
+                <li>Build my own website with HTML, CSS and JavaScript</li>
+                <li>Get better at data structures in C</li>
+                <li>Pass all my subjects with good marks</li>
+            </ol>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form method="post">
+                <p>
+                    <label for="fullname">Full name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="phone">Phone (10 digits):</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}"
+                           maxlength="10" title="Enter exactly 10 digits" required>
+                </p>
+
+                <fieldset>
+                    <legend>Gender</legend>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <p>
+                    <label for="program">Program:</label>
+                    <select id="program" name="program" required>
+                        <option value="">-- Select --</option>
+                        <option value="computer">Computer Engineering</option>
+                        <option value="electronics">Electronics Engineering</option>
+                        <option value="electrical">Electrical Engineering</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Interests</legend>
+                    <input type="checkbox" id="web" name="interests" value="web">
+                    <label for="web">Web development</label>
+                    <input type="checkbox" id="datascience" name="interests" value="datascience">
+                    <label for="datascience">Data science</label>
+                    <input type="checkbox" id="electronics" name="interests" value="electronics">
+                    <label for="electronics">Electronics</label>
+                </fieldset>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="40"></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Send</button>
+                </p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nixan Thapa| <a href="#top">Back to top</a></p>
+    </footer>
+
+</body>
+</html>
