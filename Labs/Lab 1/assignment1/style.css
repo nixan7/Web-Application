@@ -1,0 +1,124 @@
+/* applies to every element: width/height include padding and border */
+*{ 
+  box-sizing: border-box; 
+}
+
+/* page-wide defaults */
+body { 
+  font-family: "Segoe UI", Arial, sans-serif; /* first choice font, then fallback fonts */
+  line-height: 1.6;                           /* unitless: spacing between text lines */
+  margin: 0;                                  /* removes the default gap around the page */
+  background-color: #f5f5f5;                  /* light grey page background */
+  color: #222;                                /* dark grey default text colour */
+}
+
+/* gives all headings the same colour */
+h1, h2, h3 {
+    color : red;
+}
+
+ 
+/* Header and navigation */ 
+/* dark banner with centred text */
+header { 
+  background-color: #222;   /* dark banner colour */
+  color: white;             /* light text on a dark background is readable */
+  text-align: center;       /* centres the name and subtitle */
+  padding: 30px 20px;       /* space inside the banner */
+}
+
+/* Flexbox row: nav is the parent, the links are the flex items */
+nav { 
+  display: flex;            /* puts the links in a row */
+  justify-content: center;  /* centres the links horizontally */
+  gap: 12px;                /* space between the links */
+  margin-top: 12px;         /* space above the nav */
+} 
+
+/* each nav link */
+nav a {
+  color: black; 
+  text-decoration: none;    /* removes the underline */
+  padding: 8px 16px;        /* makes the link a bigger clickable area */
+  border-radius: 4px;       /* rounded corners */
+} 
+
+/* Main content */ 
+/* makes the content width fixed and centred */
+main { 
+  max-width: 900px;         /* readable width limit */
+  margin: 0 auto;           /* auto left/right margins centre the block */
+  padding: 20px;            /* space inside main */
+} 
+ 
+/* space between sections */
+section { 
+  margin-bottom: 30px;      /* space below each section */
+}
+
+/* Project cards */ 
+/* Flexbox container: the project cards are the flex items */
+.Class1 { 
+  display: flex;            /* cards sit side by side */
+  flex-wrap: wrap;          /* cards drop to the next line when there is no room */
+  gap: 16px;                /* space between cards */
+} 
+ 
+/* one project card */
+article { 
+  flex: 1 1 220px;          /* grow, shrink, starting width of 220px */
+  background-color: white; 
+  border: 1px solid #ccc;   /* thin grey outline */
+  border-radius: 8px;       /* rounded corners */
+  padding: 16px;            /* space inside the card */
+} 
+ 
+/* card hover effect: shadow appears when the mouse is over a card */
+article:hover { 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+} 
+ 
+/* Forms */ 
+/* each label sits on its own line above its field */
+form label { 
+  display: block; 
+  margin-top: 12px;         /* space above each label */
+} 
+
+/* makes the fields full width with padding, border and rounded corners */
+form input, form textarea, form select { 
+  width: 100%;              /* fields fill the form width */
+  padding: 8px;             /* space inside the field */
+  border: 1px solid #aaa; 
+  border-radius: 4px;       /* rounded corners */
+} 
+ 
+/* :focus pseudo-class: field changes when it has the cursor */
+form input:focus, form textarea:focus, form select:focus { 
+  border-color: #1f3a5f; 
+  outline: 2px solid #2f5a8f;   /* visible ring around the active field */
+  } 
+
+/* styled Send button */
+button { 
+margin-top: 14px; 
+padding: 10px 22px; 
+background-color: #1f3a5f;      /* dark blue button */
+color: white; 
+border: none;                   /* removes the default button border */
+border-radius: 4px; 
+cursor: pointer;                /* hand cursor on hover */
+} 
+
+/* button hover: colour changes when the mouse is over it */
+button:hover { 
+background-color: #2f5a8f; 
+} 
+
+/* Footer */ 
+/* centred copyright bar at the bottom */
+footer { 
+text-align: center;             /* centres the footer text */
+padding: 15px; 
+background-color: #ddd;         /* light grey footer */
+} 
